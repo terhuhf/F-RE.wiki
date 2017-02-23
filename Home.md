@@ -17,3 +17,5 @@ JnF-RE is a simple rendering engine, with CUDA.
 [GPU Gem 2](https://developer.nvidia.com/gpugems/GPUGems2/gpugems2_inside_front_cover.html)
 
 [GPU Gem 3](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_pref01.html)
+
+[Radiosity - A Programmer's Perspective](https://drive.google.com/open?id=0B6pQkFdWDI2keDlIbDRySkhsdm8)
