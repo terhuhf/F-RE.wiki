@@ -19,3 +19,11 @@ JnF-RE is a simple rendering engine, with CUDA.
 [GPU Gem 3](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_pref01.html)
 
 [Radiosity - A Programmer's Perspective](https://drive.google.com/open?id=0B6pQkFdWDI2keDlIbDRySkhsdm8)
+
+[Rasterization on Larrabee: 一个不错的实现讲解](https://software.intel.com/en-us/articles/rasterization-on-larrabee)
+
+[smallpt: 99 行的光线追踪器](http://www.kevinbeason.com/smallpt/)
+
+[如何开始用 C++ 写一个光栅化渲染器？ - 知乎](https://www.zhihu.com/question/24786878)
+
+[OpenGL 2.0 Specification](https://khronos.org/registry/OpenGL/specs/gl/glspec20.pdf)
