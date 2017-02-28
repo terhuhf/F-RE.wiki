@@ -27,3 +27,5 @@ JnF-RE is a simple rendering engine, with CUDA.
 [如何开始用 C++ 写一个光栅化渲染器？ - 知乎](https://www.zhihu.com/question/24786878)
 
 [OpenGL 2.0 Specification](https://khronos.org/registry/OpenGL/specs/gl/glspec20.pdf)
+
+[Computer Graphics and Virtual Environments From Realism to Real-Time: 里面关于 rendering equation 讲的不错](http://www0.cs.ucl.ac.uk/staff/a.steed/book_tmp/CGVE/chapters.htm)
