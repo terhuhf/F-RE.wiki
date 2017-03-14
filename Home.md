@@ -29,3 +29,11 @@ JnF-RE is a simple rendering engine, with CUDA.
 [OpenGL 2.0 Specification](https://khronos.org/registry/OpenGL/specs/gl/glspec20.pdf)
 
 [Computer Graphics and Virtual Environments From Realism to Real-Time: 里面关于 rendering equation 讲的不错](http://www0.cs.ucl.ac.uk/staff/a.steed/book_tmp/CGVE/chapters.htm)
+
+###CUDA Documentation
+
+[CUDA Programming Guide](http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html): program model, C/C++ language support, compute capability, performance guide, math functions, hardware impl, driver API, etc.
+
+[CUDA Binary Utilities](http://docs.nvidia.com/cuda/cuda-binary-utilities/index.html)
+
+[GTX 980m info](http://www.geforce.com/hardware/notebook-gpus/geforce-gtx-980m)
