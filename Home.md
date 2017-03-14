@@ -1,10 +1,10 @@
 Welcome to the JnF-RE wiki!
 
-###About
+### About
 
 JnF-RE is a simple rendering engine, with CUDA.
 
-###Reference
+### Reference
 
 [Stanford: Image Synthesis Techniques](http://graphics.stanford.edu/courses/cs348b/): This course provides a broad overview of the theory and practice of making photo-realistic imagery. Rendering is treated as a problem in modeling and simulating the physics of light and appearance.
 
@@ -30,7 +30,7 @@ JnF-RE is a simple rendering engine, with CUDA.
 
 [Computer Graphics and Virtual Environments From Realism to Real-Time: 里面关于 rendering equation 讲的不错](http://www0.cs.ucl.ac.uk/staff/a.steed/book_tmp/CGVE/chapters.htm)
 
-###CUDA Documentation
+### CUDA Documentation
 
 [CUDA Programming Guide](http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html): program model, C/C++ language support, compute capability, performance guide, math functions, hardware impl, driver API, etc.
 
