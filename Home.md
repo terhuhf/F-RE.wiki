@@ -22,7 +22,7 @@ JnF-RE is a simple rendering engine, with CUDA.
 
 [Rasterization on Larrabee: 一个不错的实现讲解](https://software.intel.com/en-us/articles/rasterization-on-larrabee)
 
-[smallpt: 99 行的光线追踪器](http://www.kevinbeason.com/smallpt/)
+[smallpt: Path Tracer in 99 lines](http://www.kevinbeason.com/smallpt/)
 
 [如何开始用 C++ 写一个光栅化渲染器？ - 知乎](https://www.zhihu.com/question/24786878)
 
