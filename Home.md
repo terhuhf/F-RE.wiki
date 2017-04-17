@@ -37,3 +37,6 @@ JnF-RE is a simple rendering engine, with CUDA.
 [CUDA Binary Utilities](http://docs.nvidia.com/cuda/cuda-binary-utilities/index.html)
 
 [GTX 980m info](http://www.geforce.com/hardware/notebook-gpus/geforce-gtx-980m)
+
+### Test Data
+[Cornell Box](http://www.graphics.cornell.edu/online/box/data.html)
