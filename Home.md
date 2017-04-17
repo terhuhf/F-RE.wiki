@@ -2,7 +2,7 @@ Welcome to the JnF-RE wiki!
 
 ### About
 
-JnF-RE is a simple rendering engine, with CUDA.
+JnF-RE is a simple rendering engine with GPU optimization on CUDA platform.
 
 ### Reference
 
